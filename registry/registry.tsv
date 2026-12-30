@@ -1,0 +1,4 @@
+id	kind	name	home	rules	knowledge	acceptance	status	relates_to
+harness	map	taiqi-harness map	.	AGENTS-INDEX.md	-	dirctl check green	v0.1	
+demo-game	project	Demo game	examples/projects/demo-game	project AGENTS.md	-	playtest sign-off	example	demo-site
+demo-site	project	Demo site	examples/projects/demo-site	project AGENTS.md	-	HTTP 200 + visual check	example	demo-game
